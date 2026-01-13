@@ -1,0 +1,508 @@
+/* =========================
+   GLOBAL RESET
+========================= */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: "Segoe UI", Roboto, Arial, sans-serif;
+    background: #f3f5f9;
+    color: #2c3e50;
+}
+
+/* =========================
+   SIDEBAR
+========================= */
+.sidebar {
+    position: fixed;
+    left: 0;
+    top: 0;
+    width: 240px;
+    height: 100vh;
+    background: linear-gradient(180deg, #1f2b3a, #2c3e50, #34495e);
+    padding: 25px 15px;
+}
+
+.sidebar h2 {
+    color: #fff;
+    text-align: center;
+    font-weight: 600;
+    letter-spacing: 1px;
+}
+
+.sidebar p {
+    text-align: center;
+    margin-bottom: 30px;
+    border-bottom: 2px solid gray;
+    padding-bottom: 20px;
+}
+
+.sidebar a {
+    display: block;
+    color: #dfe6e9;
+    padding: 12px 15px;
+    margin-bottom: 10px;
+    border-radius: 8px;
+    text-decoration: none;
+    transition: all 0.3s ease;
+}
+
+.sidebar-menu a:hover,
+.sidebar-menu a.active {
+    background: #34495e;
+    border-left: 3px solid #3498db;
+}
+
+/* =========================
+   CONTENT AREA
+========================= */
+.content {
+    margin-left: 240px;
+    /* matches sidebar width */
+    padding: 20px 30px;
+    min-height: 100vh;
+    background-color: #f3f5f9;
+}
+
+/* =========================
+   QUICK LINKS
+========================= */
+.quick-links {
+    margin-bottom: 20px;
+}
+
+.quick-links .btn {
+    display: inline-block;
+    margin-right: 10px;
+    margin-bottom: 10px;
+    background-color: #007bff;
+    color: white;
+    padding: 6px 14px;
+    border-radius: 6px;
+    text-decoration: none;
+    font-size: 14px;
+    transition: 0.2s;
+}
+
+.quick-links .btn:hover {
+    background-color: #0056b3;
+    transform: translateY(-2px);
+}
+
+/* =========================
+   DASHBOARD CARDS
+========================= */
+.cards {
+    display: flex;
+    gap: 20px;
+    flex-wrap: wrap;
+    margin-top: 20px;
+}
+
+.card {
+    background: #fff;
+    border-radius: 14px;
+    padding: 25px;
+    width: 220px;
+    text-align: center;
+    box-shadow: 0 8px 20px rgba(0, 0, 0, 0.05);
+    transition: all 0.3s ease;
+}
+
+.card b {
+    display: block;
+    font-size: 36px;
+    margin-top: 12px;
+}
+
+.clickable:hover {
+    transform: translateY(-5px);
+    box-shadow: 0 12px 30px rgba(0, 0, 0, 0.08);
+}
+
+.success {
+    background: linear-gradient(135deg, #1dd1a1, #10ac84);
+    color: white;
+}
+
+.danger {
+    background: linear-gradient(135deg, #ff6b6b, #ee5253);
+    color: white;
+}
+
+.info {
+    background: linear-gradient(135deg, #54a0ff, #2e86de);
+    color: white;
+}
+
+/* =========================
+   TABLES (Products & Tests)
+========================= */
+table {
+    width: 100%;
+    border-collapse: collapse;
+    margin-top: 15px;
+    background: #fff;
+    border-radius: 8px;
+    overflow: hidden;
+    box-shadow: 0 5px 15px rgba(0, 0, 0, 0.05);
+}
+
+th,
+td {
+    padding: 12px 16px;
+    text-align: left;
+    font-size: 14px;
+}
+
+th {
+    background-color: #007bff;
+    color: #fff;
+}
+
+tr:nth-child(even) {
+    background-color: #f9f9f9;
+}
+
+tr:hover {
+    background-color: #f1f1f1;
+    transform: scale(1.01);
+    transition: 0.2s;
+}
+
+tr td:first-child {
+    border-top-left-radius: 8px;
+    border-bottom-left-radius: 8px;
+}
+
+tr td:last-child {
+    border-top-right-radius: 8px;
+    border-bottom-right-radius: 8px;
+}
+
+/* =========================
+   STATUS BADGES
+========================= */
+.status-badge {
+    display: inline-block;
+    padding: 5px 10px;
+    border-radius: 5px;
+    font-weight: 600;
+    text-align: center;
+    min-width: 90px;
+}
+
+.status-passed {
+    background-color: #d4edda;
+    color: #155724;
+}
+
+.status-failed {
+    background-color: #f8d7da;
+    color: #721c24;
+}
+
+.status-testing {
+    background-color: #d1ecf1;
+    color: #0c5460;
+}
+
+.status-cpri {
+    background-color: #fff3cd;
+    color: #856404;
+}
+
+.status-re {
+    background-color: #f0f0f0;
+    color: #333;
+}
+
+/* =========================
+   FORM BUTTONS & SELECT
+========================= */
+button,
+.btn {
+    background-color: #007bff;
+    color: #fff;
+    padding: 6px 12px;
+    border-radius: 5px;
+    border: none;
+    cursor: pointer;
+    font-size: 14px;
+    transition: 0.2s;
+}
+
+button[name="reject"] {
+    background-color: #dc3545;
+}
+
+button:hover,
+.btn:hover {
+    background-color: #0056b3;
+}
+
+select {
+    padding: 6px 10px;
+    border-radius: 5px;
+    border: 1px solid #ccc;
+    font-size: 14px;
+    margin-right: 6px;
+}
+
+/* =========================
+   LOGIN PAGE
+========================= */
+.login-body {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    height: 100vh;
+    background: linear-gradient(135deg, #141e30, #243b55);
+}
+
+.login-box {
+    background: #fff;
+    padding: 35px;
+    width: 340px;
+    border-radius: 16px;
+    box-shadow: 0 25px 50px rgba(0, 0, 0, 0.25);
+}
+
+.login-box h2 {
+    text-align: center;
+    margin-bottom: 25px;
+}
+
+.login-box input {
+    width: 100%;
+    padding: 12px;
+    margin-bottom: 15px;
+    border-radius: 8px;
+    border: 1px solid #ccc;
+    outline: none;
+}
+
+.login-box input:focus {
+    border-color: #6c5ce7;
+}
+
+.login-box button {
+    width: 100%;
+    padding: 12px;
+    font-size: 16px;
+}
+
+.error {
+    margin-top: 10px;
+    color: #e74c3c;
+    text-align: center;
+}
+
+/* =========================
+   RESPONSIVE
+========================= */
+@media (max-width: 900px) {
+    .sidebar {
+        position: relative;
+        width: 100%;
+        height: auto;
+    }
+
+    .content {
+        margin-left: 0;
+        padding: 20px;
+    }
+
+    .cards {
+        flex-wrap: wrap;
+    }
+}
+
+.clickable {
+    text-decoration: none;
+    /* remove underline */
+    color: inherit;
+    cursor: pointer;
+}
+
+.clickable:hover {
+    transform: translateY(-5px);
+    box-shadow: 0 8px 20px rgba(0, 0, 0, 0.12);
+}
+
+/* =========================
+   CLEAN TABLE STYLING
+========================= */
+table {
+    width: 95%;
+    /* move slightly left */
+    margin: 20px 0;
+    border-collapse: collapse;
+    font-family: Arial, sans-serif;
+    background-color: #fff;
+    border-radius: 8px;
+    overflow: hidden;
+    box-shadow: 0 5px 15px rgba(0, 0, 0, 0.05);
+}
+
+/* Table Header */
+table th {
+    background-color: #007bff;
+    /* primary blue */
+    color: #fff;
+    padding: 12px 16px;
+    text-align: left;
+    font-weight: 600;
+    font-size: 14px;
+}
+
+/* Table Cells */
+table td {
+    padding: 12px 16px;
+    border-bottom: 1px solid #e0e0e0;
+    font-size: 14px;
+    vertical-align: middle;
+}
+
+/* Alternate Row Colors */
+table tr:nth-child(even) {
+    background-color: #f9f9f9;
+}
+
+/* Hover Row Effect */
+table tr:hover {
+    background-color: #f1f1f1;
+    transform: scale(1.01);
+    transition: all 0.2s ease;
+}
+
+/* Rounded Corners for Table Rows */
+tr td:first-child {
+    border-top-left-radius: 8px;
+    border-bottom-left-radius: 8px;
+}
+
+tr td:last-child {
+    border-top-right-radius: 8px;
+    border-bottom-right-radius: 8px;
+}
+
+/* =========================
+   STATUS BADGES
+========================= */
+.status-badge {
+    display: inline-block;
+    padding: 5px 10px;
+    border-radius: 5px;
+    font-weight: 600;
+    text-align: center;
+    min-width: 80px;
+    font-size: 13px;
+}
+
+/* Status Colors */
+.status-passed {
+    background-color: #d4edda;
+    color: #155724;
+}
+
+.status-failed {
+    background-color: #f8d7da;
+    color: #721c24;
+}
+
+.status-testing {
+    background-color: #d1ecf1;
+    color: #0c5460;
+}
+
+.status-cpri {
+    background-color: #fff3cd;
+    color: #856404;
+}
+
+.status-re {
+    background-color: #f0f0f0;
+    color: #333;
+}
+
+/* =========================
+   BUTTONS INSIDE TABLE
+========================= */
+table button,
+.btn {
+    padding: 6px 12px;
+    border-radius: 5px;
+    border: none;
+    font-size: 13px;
+    cursor: pointer;
+    transition: 0.2s;
+    margin-right: 5px;
+}
+
+/* Pass / Fail Buttons */
+.btn-pass {
+    background-color: #28a745;
+    color: white;
+}
+
+.btn-fail {
+    background-color: #dc3545;
+    color: white;
+}
+
+.btn-pass:hover {
+    background-color: #218838;
+}
+
+.btn-fail:hover {
+    background-color: #c82333;
+}
+
+/* Form select inside table */
+table select {
+    padding: 6px 10px;
+    border-radius: 5px;
+    border: 1px solid #ccc;
+    font-size: 13px;
+    margin-right: 5px;
+}
+
+/* FILTER BUTTONS CONTAINER */
+.filters {
+    display: flex;
+    flex-wrap: wrap;
+    /* Buttons wrap on smaller screens */
+    justify-content: center;
+    margin-bottom: 20px;
+    gap: 10px;
+    /* space between buttons */
+}
+
+/* BUTTONS */
+.filter-btn {
+    padding: 8px 18px;
+    background-color: #007bff;
+    color: #fff;
+    text-decoration: none;
+    border-radius: 6px;
+    transition: 0.3s;
+    font-weight: 500;
+    white-space: nowrap;
+    text-align: center;
+    min-width: 80px;
+    /* ensures uniform size */
+}
+
+.filter-btn:hover {
+    background-color: #0056b3;
+}
+
+.filter-btn.active {
+    background-color: #28a745;
+    /* Active filter highlighted in green */
+    color: #fff;
+}
